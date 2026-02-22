@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Mini FIFA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>⚽ Ultimate Mini FIFA</h1>
+
+  <div id="menu">
+    <h2>Team Customization</h2>
+    <input id="team1Name" placeholder="Team 1 Name" value="Red Dragons"><br>
+    <input id="team2Name" placeholder="Team 2 Name" value="Blue Sharks"><br>
+    <label>Team 1 Color: <input type="color" id="team1Color" value="#ff0000"></label><br>
+    <label>Team 2 Color: <input type="color" id="team2Color" value="#0000ff"></label><br>
+    <label><input type="checkbox" id="aiToggle"> Enable AI for Team 2</label><br><br>
+    <button onclick="startGame()">Start Match</button>
+  </div>
+
+  <div id="endScreen" style="display:none;">
+    <h2 id="resultText"></h2>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+
+  <canvas id="gameCanvas" width="1000" height="600"></canvas>
+
+  <audio id="kickSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_7b6b1c4b45.mp3"></audio>
+  <audio id="goalSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_2b8d5fae89.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
